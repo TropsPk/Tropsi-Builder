@@ -90,6 +90,7 @@ env:
   MERGE_CONFIG_FILES: "vendor/debugfs.config"
 
   FREE_MORE_SPACE: "false"
+  PREFER_THINLTO: "false" # Prefer ThinLTO over Full LTO when supported (skips non-LTO/unsupported kernels). Off = keep previous Full LTO behavior.
 
 jobs:
   build-kernel:
